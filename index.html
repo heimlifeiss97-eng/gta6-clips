@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Launch Cut Pipeline — Cod3Artstudio</title>
+  <meta name="description" content="Unofficial AI-made GTA 6 fan edits by @Cod3Artstudio. Not affiliated with Rockstar Games. FunnyAImals NFTs and a community coin coming soon.">
+  <meta property="og:title" content="AI Launch Cut Pipeline — Cod3Artstudio">
+  <meta property="og:description" content="Unofficial AI-made GTA 6 fan edits. Not affiliated with Rockstar Games.">
+  <meta property="og:image" content="kit/images/banner_1500x500.png">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" type="image/png" href="kit/images/profile_400x400.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #080a0f;
+      --panel: #10131b;
+      --line: #242a38;
+      --text: #eef1f7;
+      --muted: #9aa3b5;
+      --magenta: #ff2f92;
+      --cyan: #00e5ff;
+      --coral: #ff5a46;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); }
+    body {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 15px;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { color: #fff; text-decoration: underline; }
+    .hero {
+      position: relative;
+      width: 100%;
+      height: min(42vw, 420px);
+      min-height: 220px;
+      overflow: hidden;
+      border-bottom: 3px solid var(--magenta);
+      box-shadow: 0 1px 0 var(--cyan);
+    }
+    .hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      display: block;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px 80px; }
+    header.brand {
+      display: flex;
+      gap: 22px;
+      align-items: flex-end;
+      margin-top: -64px;
+      position: relative;
+      z-index: 2;
+    }
+    .avatar {
+      width: 128px;
+      height: 128px;
+      border-radius: 50%;
+      border: 3px solid #0b0d12;
+      box-shadow: 0 0 0 2px var(--magenta), 0 0 24px rgba(255, 47, 146, 0.35);
+      background: #000;
+      object-fit: cover;
+      flex: 0 0 128px;
+    }
+    h1 {
+      font-family: Anton, Impact, sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      font-size: clamp(28px, 5vw, 48px);
+      line-height: 0.95;
+      margin: 0 0 8px;
+      text-transform: uppercase;
+    }
+    .kicker {
+      color: var(--cyan);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+    .lede { color: var(--muted); margin: 0; max-width: 40em; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 28px 0 8px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 9px 14px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      color: var(--text);
+      border-radius: 4px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .btn:hover {
+      border-color: var(--cyan);
+      color: #fff;
+      text-decoration: none;
+      box-shadow: 0 0 16px rgba(0, 229, 255, 0.18);
+    }
+    .btn.primary { border-color: var(--magenta); }
+    .btn.primary:hover { border-color: var(--magenta); box-shadow: 0 0 16px rgba(255, 47, 146, 0.25); }
+    section {
+      margin-top: 40px;
+      padding: 24px;
+      background: linear-gradient(180deg, #10131b 0%, #0c0f16 100%);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    h2 {
+      font-family: Anton, Impact, sans-serif;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      font-size: 26px;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+    }
+    .soon {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 2px 8px;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: #fff;
+      background: var(--magenta);
+      border-radius: 3px;
+      vertical-align: middle;
+      position: relative;
+      top: -3px;
+    }
+    .coin {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .coin img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: #000;
+      box-shadow: 0 0 32px rgba(0, 229, 255, 0.18);
+    }
+    .muted { color: var(--muted); }
+    .disclaimer {
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      margin-top: 48px;
+      padding-top: 20px;
+    }
+    footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #6c7384;
+    }
+    @media (max-width: 640px) {
+      header.brand { flex-direction: column; align-items: flex-start; margin-top: -48px; }
+      .avatar { width: 96px; height: 96px; flex-basis: 96px; }
+      .coin { grid-template-columns: 1fr; }
+      .coin img { width: 160px; height: 160px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <img src="kit/images/banner_1500x500.png" alt="Neon night street, unofficial AI Launch Cut Pipeline banner">
+  </div>
+  <div class="wrap">
+    <header class="brand">
+      <img class="avatar" src="kit/images/profile_400x400.png" alt="Cod3Artstudio neon palm emblem">
+      <div>
+        <p class="kicker">@Cod3Artstudio  ·  fan project</p>
+        <h1>AI Launch Cut Pipeline</h1>
+        <p class="lede">Unofficial AI-made GTA 6 fan edits. Two new cuts a day. Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.</p>
+      </div>
+    </header>
+
+    <nav class="links" aria-label="Official links">
+      <a class="btn primary" href="https://x.com/Cod3Artstudio">X @Cod3Artstudio</a>
+      <a class="btn" href="https://discord.gg/ffE7AgqPy">Discord</a>
+      <a class="btn" href="https://pump.fun/profile/ESGDZ5svTWfFQp8zRJ8V1GgZVf6Mrsycwx632dhUdQg7">pump.fun profile</a>
+      <a class="btn" href="https://opensea.io/collection/funnyaimals">FunnyAImals on OpenSea</a>
+      <a class="btn" href="https://github.com/heimlifeiss97-eng/gta6-clips">GitHub</a>
+    </nav>
+
+    <section>
+      <h2>The cuts</h2>
+      <p>Every episode is an AI-made fan edit in a dark “launch cut pipeline” dashboard look: original characters, beat-synced cuts, no official footage, logos, or fonts. New videos go out on <a href="https://x.com/Cod3Artstudio">@Cod3Artstudio</a> at 12:00 and 19:00 (Europe/Berlin). Files for those posts live in this repo’s <a href="https://github.com/heimlifeiss97-eng/gta6-clips/releases">Releases</a>.</p>
+      <p class="muted">FunnyAImals NFTs are a separate daily drop at 15:00 on the same account, collected on OpenSea (Base).</p>
+    </section>
+
+    <section>
+      <h2>NEONPIPE <span class="soon">Coming soon</span></h2>
+      <div class="coin">
+        <img src="kit/images/coin_1000x1000.png" alt="NEONPIPE coin artwork, neon palm on a dark metal coin">
+        <div>
+          <p>A community coin for this unofficial fan-edit pipeline is planned on pump.fun (Solana), with the working name <strong>NEONPIPE</strong> and ticker <strong>$NPIPE</strong>.</p>
+          <p class="muted">No contract address yet. There is no live coin page to share. When it launches, the official link will appear here and on @Cod3Artstudio. This is not the planned FunnyAImals token $AIMAL on Base.</p>
+        </div>
+      </div>
+    </section>
+
+    <p class="disclaimer">
+      This is an unofficial fan project. It is not affiliated with, endorsed by, or sponsored by Rockstar Games, Take-Two Interactive, or any related rights holder. “GTA” and “Grand Theft Auto” are trademarks of their owners, used here only to describe fan-made AI edits. Videos and artwork are original AI-generated fan works, labeled as such. Nothing on this page is financial advice. Cryptocurrency is high risk; you can lose everything. Do your own research, and never spend more than you can afford to lose. Official links are only the ones listed above.
+    </p>
+    <footer>Cod3Artstudio  ·  AI-made fan edits  ·  not official</footer>
+  </div>
+</body>
+</html>
