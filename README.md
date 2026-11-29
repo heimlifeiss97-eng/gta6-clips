@@ -4,22 +4,27 @@
 
 Unofficial **AI-made GTA 6 fan edits** from [@Cod3Artstudio](https://x.com/Cod3Artstudio). Dark “launch cut pipeline” dashboard videos, original characters, beat-synced cuts. **Not affiliated with, endorsed by, or sponsored by Rockstar Games or Take-Two Interactive.**
 
-Two new cuts a day on X, at 12:00 and 19:00 (Europe/Berlin). FunnyAImals NFTs remain a separate daily drop at 15:00 on the same account.
+Two new cuts a day on X, at 12:00 and 19:00 (Europe/Berlin). FunnyAImals NFTs remain a separate daily drop at 15:00 on the same account: 11 one-of-ones and 6 editions on [OpenSea (Base)](https://opensea.io/collection/funnyaimals).
 
 ## Official links
 
 - **X:** [https://x.com/Cod3Artstudio](https://x.com/Cod3Artstudio)
 - **Discord:** [https://discord.gg/ffE7AgqPy](https://discord.gg/ffE7AgqPy)
+- **$NPIPE on pump.fun:** [https://pump.fun/coin/F1rjPGAxb3h1PezpvpuQTrrL1ehQeLzqiBuQN3rgpump](https://pump.fun/coin/F1rjPGAxb3h1PezpvpuQTrrL1ehQeLzqiBuQN3rgpump)
 - **pump.fun profile:** [https://pump.fun/profile/ESGDZ5svTWfFQp8zRJ8V1GgZVf6Mrsycwx632dhUdQg7](https://pump.fun/profile/ESGDZ5svTWfFQp8zRJ8V1GgZVf6Mrsycwx632dhUdQg7)
-- **FunnyAImals on OpenSea:** [https://opensea.io/collection/funnyaimals](https://opensea.io/collection/funnyaimals)
+- **FunnyAImals on OpenSea (Base):** [https://opensea.io/collection/funnyaimals](https://opensea.io/collection/funnyaimals) — 11 one-of-ones and 6 editions
 - **Project site (GitHub Pages):** [https://heimlifeiss97-eng.github.io/gta6-clips/](https://heimlifeiss97-eng.github.io/gta6-clips/)
 - **This repo:** [https://github.com/heimlifeiss97-eng/gta6-clips](https://github.com/heimlifeiss97-eng/gta6-clips)
 
-## Coin — coming soon
+## Coin — $NPIPE
 
-A community coin for this unofficial fan-edit pipeline is planned on pump.fun (Solana). Working name **NEONPIPE**, ticker **$NPIPE**.
+**NEONPIPE** ($NPIPE) is the community coin for this unofficial fan-edit pipeline and is live on pump.fun (Solana).
 
-**No contract address yet.** There is no live coin page to share. When it launches, the official link will be posted on @Cod3Artstudio and on the project site. This is not the planned FunnyAImals token $AIMAL on Base.
+Official coin page: [https://pump.fun/coin/F1rjPGAxb3h1PezpvpuQTrrL1ehQeLzqiBuQN3rgpump](https://pump.fun/coin/F1rjPGAxb3h1PezpvpuQTrrL1ehQeLzqiBuQN3rgpump)
+
+Contract address (CA): `F1rjPGAxb3h1PezpvpuQTrrL1ehQeLzqiBuQN3rgpump`
+
+$NPIPE is a community coin, not financial advice. This is not the planned FunnyAImals token $AIMAL on Base. $AIMAL is not live yet.
 
 Artwork: [kit/images/coin_1000x1000.png](kit/images/coin_1000x1000.png)
 
