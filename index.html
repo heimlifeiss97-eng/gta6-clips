@@ -142,11 +142,15 @@
     }
     .coin {
       display: grid;
-      grid-template-columns: 180px 1fr;
+      grid-template-columns: 180px minmax(0, 1fr);
       gap: 24px;
       align-items: center;
     }
+    .coin > * { min-width: 0; max-width: 100%; }
+    header.brand > * { min-width: 0; max-width: 100%; }
+    section, .wrap { max-width: 100%; }
     .coin img {
+      max-width: 100%;
       width: 180px;
       height: 180px;
       border-radius: 50%;
@@ -174,11 +178,17 @@
       box-shadow: 0 0 28px rgba(255, 47, 146, 0.22), 0 0 18px rgba(0, 229, 255, 0.12);
       margin: 0 0 20px;
     }
-    .ca {
+    .ca, code {
       font-family: "IBM Plex Mono", ui-monospace, monospace;
+      overflow-wrap: anywhere;
       word-break: break-all;
-      color: var(--cyan);
     }
+    .ca { color: var(--cyan); }
+    section p, section a, .lede, h1, h2 {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+    img, video { max-width: 100%; }
     .coin-desc { white-space: pre-line; margin: 0 0 12px; }
     .coin-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 8px; }
     .disclaimer {
@@ -196,7 +206,10 @@
     @media (max-width: 640px) {
       header.brand { flex-direction: column; align-items: flex-start; margin-top: -48px; }
       .avatar { width: 96px; height: 96px; flex-basis: 96px; }
-      .coin { grid-template-columns: 1fr; }
+      .wrap { padding-left: 16px; padding-right: 16px; }
+      section { padding: 18px; }
+      .coin { grid-template-columns: minmax(0, 1fr); }
+      .links .btn { max-width: 100%; overflow-wrap: anywhere; }
       .coin img { width: 160px; height: 160px; }
     }
   </style>
